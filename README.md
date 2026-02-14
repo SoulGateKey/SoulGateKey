@@ -1,5 +1,10 @@
 ## Hi there 👋
+# SoulGateKey, a baka pig.
 
+using c# to copy codes  
+using python to do some tools for myself  
+using c/c++ for hardware develop (mainly arduino)  
+forgetted java  
 <!--
 **SoulGateKey/SoulGateKey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
